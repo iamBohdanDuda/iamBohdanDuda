@@ -32,6 +32,10 @@
     <th><a href="https://github.com/iamBohdanDuda/nurture-ai">nurture-ai</a></th>
     <td><b>AI-powered pregnancy companion.</b> <i>TypeScript</i></td>
   </tr>
+  <tr>
+    <th><a href="https://github.com/iamBohdanDuda/trip-planner">trip-planner</a></th>
+    <td><b>AI agent trip planner Mastra workflow that finds real travel options based on user needs.</b> <i>TypeScript</i></td>
+  </tr>
 </table>
 
 ---
